@@ -1,0 +1,23 @@
+# Dependencias y compilados
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Base de datos local (opcional: quita la siguiente línea si quieres subir data.db)
+server/data.db
+
+# Logs y sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json

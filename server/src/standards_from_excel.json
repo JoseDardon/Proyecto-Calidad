@@ -1,0 +1,3105 @@
+{
+  "ADM_REG": {
+    "sheet": "ADMISION Y REGISTRO",
+    "sheet_order": 0,
+    "criteria": [
+      {
+        "name": "Indaga el motivo de consulta (si existen signos de peligro prioriza la atención).",
+        "medio": "Observación",
+        "sort_order": 1,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Solicita carné a usuaria para búsqueda de expediente.",
+        "medio": "Observación y Carné",
+        "sort_order": 2,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Busca expediente clínico si es re-consulta.",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Elabora expediente clínico si es primera consulta.",
+        "medio": "Expediente Clínico",
+        "sort_order": 4,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Entrega carné a usuaria (si es primera consulta).",
+        "medio": "Carné",
+        "sort_order": 5,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Orienta a usuaria sobre la importancia de llevar carné a su control de citas.",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Orienta para que se dirija a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 7,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Traslada expedientes a clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 8,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Recopila y archiva los expedientes utilizados en consulta.",
+        "medio": "Observación",
+        "sort_order": 9,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Resguarda los expedientes ordenadamente en archivos con llave.",
+        "medio": "Observación",
+        "sort_order": 10,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Acceso a expedientes durante el horario de atención.",
+        "medio": "Archivo",
+        "sort_order": 11,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      },
+      {
+        "name": "Entrega expedientes utilizados al responsable de archivo.",
+        "medio": "Observación y Entrevista a proveedor",
+        "sort_order": 12,
+        "section": "ADMISIÓN Y REGISTRO",
+        "estandar": "1. Toda usuaria/o cuenta con admisión y registro completo."
+      }
+    ]
+  },
+  "EMB": {
+    "sheet": "ATENCION PRENATAL",
+    "sheet_order": 1,
+    "criteria": [
+      {
+        "name": "Identifica signos y síntomas de peligro y prioriza su atención con el proveedor de la consulta.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 1,
+        "section": "ATENCIÓN PRENATAL EN PRECONSULTA",
+        "estandar": "1. Toda embarazada recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Evalúa signos vitales (presión arterial, temperatura, pulso, respiración).",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "ATENCIÓN PRENATAL EN PRECONSULTA",
+        "estandar": "1. Toda embarazada recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Realiza control de peso y talla. (Si es antes de las 12 semanas, medición de circunferencia media de brazo)",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": "ATENCIÓN PRENATAL EN PRECONSULTA",
+        "estandar": "1. Toda embarazada recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente.",
+        "medio": "Expediente Clínico",
+        "sort_order": 4,
+        "section": "ATENCIÓN PRENATAL EN PRECONSULTA",
+        "estandar": "1. Toda embarazada recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "ATENCIÓN PRENATAL EN PRECONSULTA",
+        "estandar": "1. Toda embarazada recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Verifica signos y síntomas de peligro.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 6,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Informa a la usuaria el procedimiento a realizar.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 7,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Determina edad gestacional por fecha de última regla (FUR) o altura uterina.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 8,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Identifica presentación fetal de la 36 semanas en adelante.",
+        "medio": "Observación",
+        "sort_order": 9,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Evalua frecuencia cardiaca fetal (FCF) de las 20 semanas en adelante.",
+        "medio": "Observación",
+        "sort_order": 10,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Activa Código Rojo si el caso lo amerita",
+        "medio": "Hoja de seguimiento de Código Rojo",
+        "sort_order": 11,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutiva si el caso lo amerita",
+        "medio": "Hoja de Referencia y Contrareferencia y Expediente Clínico",
+        "sort_order": 12,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Registra vigilancia de la embarazada (si es primera consulta).",
+        "medio": "Ficha de vigilancia/de riesgo obstétricode la embarazada",
+        "sort_order": 13,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Evalua estado nutricional y ganancia de peso",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 14,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Refiere para pruebas de laboratorio, según trimestre de embarazo, en formularios correspondientes con firma y sello del servicio.",
+        "medio": "Observación, Formularios de laboratorio y Expediente Clínico",
+        "sort_order": 15,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Informa a usuaria resultados de pruebas de laboratorio.",
+        "medio": "Observación, Expediente Clínico y Entrevista a usuaria",
+        "sort_order": 16,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Prescribe suplementación con hierro, ácido fólico y/o tratamiento según diagnóstico.",
+        "medio": "Observación, Expediente Clínico, SIGSA 3 C/S",
+        "sort_order": 17,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Orienta sobre la importancia del tratamiento completo y el cumplimiento de las dosis recomendadas.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 18,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Revisa carné y ordena vacuna Td y Tdap",
+        "medio": "Observación y Carné",
+        "sort_order": 19,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Realiza controles prenatales y evaluación nutricional. (Si se capta antes de las 12 semanas de embarazo y su seguimiento).",
+        "medio": "Expediente Clínico",
+        "sort_order": 20,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Refiere para evaluación odontológica al menos dos veces durante su control prenatal.",
+        "medio": "Expediente Clínico",
+        "sort_order": 21,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente y define siguiente cita.",
+        "medio": "Carné, Expediente Clínico, SIGSA 3 C/S",
+        "sort_order": 22,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Indaga si tiene dudas.",
+        "medio": "Observación",
+        "sort_order": 23,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 24,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Toda embarazada recibe atención prenatal, según normas."
+      },
+      {
+        "name": "Importancia de los cuatro controles pre-natales.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 25,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Signos y síntomas de peligro durante el embarazo.",
+        "medio": "Observación",
+        "sort_order": 26,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Importancia del control post-parto.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 27,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Alimentación durante el embarazo y uso de micronutrientes.",
+        "medio": "Observación",
+        "sort_order": 28,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Plan de parto.",
+        "medio": "Observación",
+        "sort_order": 29,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Plan de emergencia familiar.",
+        "medio": "Observación",
+        "sort_order": 30,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación",
+        "sort_order": 31,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Lactancia materna exclusiva.",
+        "medio": "Observación",
+        "sort_order": 32,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Planificación familiar.",
+        "medio": "Observación",
+        "sort_order": 33,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Oferta detección temprana de cancer de cervix,mediante Papanicolaou o IVAA",
+        "medio": "Observación",
+        "sort_order": 34,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Pre y post prueba de VIH y Sífilis (Identificación de riesgos, consentimiento informado, resultado).",
+        "medio": "Observación y Libro de Consejería",
+        "sort_order": 35,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda embarazada recibe orientación y/o consejería sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Entrega dosis completas del medicamento.",
+        "medio": "Observación, Receta, SIGSA 4 C/S",
+        "sort_order": 36,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda embarazada recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Explica dosis, horarios y efectos del tratamiento.",
+        "medio": "Observación",
+        "sort_order": 37,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda embarazada recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Verifica si comprendió la explicación.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 38,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda embarazada recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Registra medicamento entregado y no entregado.",
+        "medio": "Observación, SIGSA 4 C/S y Registro Diario de Demanda",
+        "sort_order": 39,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda embarazada recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Solicita firma o huella digital (si se entrega medicamento).",
+        "medio": "Observación",
+        "sort_order": 40,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda embarazada recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Hace énfasis en importancia de próxima cita.",
+        "medio": "Observación y Carné",
+        "sort_order": 41,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda embarazada recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Entrega sulfato ferroso (2 tabletas cada 8 días). (24 tab)",
+        "medio": "SIGSA 4 C/S",
+        "sort_order": 42,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Entrega ácido fólico (1 tableta cada 8 días). (12 tab)",
+        "medio": "Observación",
+        "sort_order": 43,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Explica uso correcto de suplementos.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 44,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Verifica si comprendió la explicación.",
+        "medio": "Observación",
+        "sort_order": 45,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Registra suplemento entregado y no entregado.",
+        "medio": "Observación,SIGSA 4 C/S y Registro Diario de Demanda",
+        "sort_order": 46,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Solicita firma o huella digital (si se entrega suplemento).",
+        "medio": "Observación",
+        "sort_order": 47,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Hace énfasis en importancia de próxima cita.",
+        "medio": "Observación y Carné",
+        "sort_order": 48,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda embarazada recibe suplementación, según normas."
+      },
+      {
+        "name": "Revisa carné.",
+        "medio": "Observación",
+        "sort_order": 49,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda embarazada se le administra biológico según esquema de vacunación."
+      },
+      {
+        "name": "Administra biológico (Td, Tdap).",
+        "medio": "Observación y Carné",
+        "sort_order": 50,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda embarazada se le administra biológico según esquema de vacunación."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente.",
+        "medio": "Carné y SIGSA 5b",
+        "sort_order": 51,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda embarazada se le administra biológico según esquema de vacunación."
+      }
+    ]
+  },
+  "PARTO": {
+    "sheet": "ATENCION PARTO",
+    "sheet_order": 2,
+    "criteria": [
+      {
+        "name": "Verifica signos y síntomas de peligro.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 1,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Determina edad gestacional por fecha de última regla (FUR) o altura uterina.",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Identifica presentación fetal.",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Evalua frecuencia cardiaca fetal (FCF).",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Realiza examen vaginal.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutivasi el caso lo amerita.",
+        "medio": "Expediente Clínico y Hoja de Referencia y Contrareferencia",
+        "sort_order": 6,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Inicia llenado de partograma.",
+        "medio": "Partograma",
+        "sort_order": 7,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Registra la informacion en documentación corrrespondiente.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 8,
+        "section": "ENCAMAMIENTO",
+        "estandar": "1. Toda embarazada con trabajo de parto recibe una evaluación integral según normas."
+      },
+      {
+        "name": "Registra frecuencia cardíaca fetal (FCF) cada media hora.",
+        "medio": "Partograma",
+        "sort_order": 9,
+        "section": "LABOR Y PARTO",
+        "estandar": "2. A toda embarazada con trabajo de parto se le debe llenar el partograma."
+      },
+      {
+        "name": "Registra características del líquido amniótico.",
+        "medio": "Observación",
+        "sort_order": 10,
+        "section": "LABOR Y PARTO",
+        "estandar": "2. A toda embarazada con trabajo de parto se le debe llenar el partograma."
+      },
+      {
+        "name": "Inicia partograma sobre la línea de alerta y registra dilatación.",
+        "medio": "Observación",
+        "sort_order": 11,
+        "section": "LABOR Y PARTO",
+        "estandar": "2. A toda embarazada con trabajo de parto se le debe llenar el partograma."
+      },
+      {
+        "name": "Registra descenso según técnica de los quintos.",
+        "medio": "Observación",
+        "sort_order": 12,
+        "section": "LABOR Y PARTO",
+        "estandar": "2. A toda embarazada con trabajo de parto se le debe llenar el partograma."
+      },
+      {
+        "name": "Registra número de contracciones cada media hora.",
+        "medio": "Observación",
+        "sort_order": 13,
+        "section": "LABOR Y PARTO",
+        "estandar": "2. A toda embarazada con trabajo de parto se le debe llenar el partograma."
+      },
+      {
+        "name": "Registra signos vitales según norma y evolución de la paciente.",
+        "medio": "Observación",
+        "sort_order": 14,
+        "section": "LABOR Y PARTO",
+        "estandar": "2. A toda embarazada con trabajo de parto se le debe llenar el partograma."
+      },
+      {
+        "name": "Evalua a embarazada al inicio del cambio de curva y/o signos de sufrimiento fetal.",
+        "medio": "Observación, Partograma, Expediente Clínico y Entrevista a proveedor",
+        "sort_order": 15,
+        "section": "LABOR Y PARTO",
+        "estandar": "3. Toma decisiones en base a desviaciones del partograma."
+      },
+      {
+        "name": "Realiza manejo de acuerdo a la desviación detectada de la curva.",
+        "medio": "Observación",
+        "sort_order": 16,
+        "section": "LABOR Y PARTO",
+        "estandar": "3. Toma decisiones en base a desviaciones del partograma."
+      },
+      {
+        "name": "Activa Código Rojo si el caso lo amerita",
+        "medio": "Hoja de seguimiento de Código Rojo",
+        "sort_order": 17,
+        "section": "LABOR Y PARTO",
+        "estandar": "3. Toma decisiones en base a desviaciones del partograma."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutiva si el caso lo amerita",
+        "medio": "Expediente Clínico y Hoja de Referencia y Contrareferencia",
+        "sort_order": 18,
+        "section": "LABOR Y PARTO",
+        "estandar": "3. Toma decisiones en base a desviaciones del partograma."
+      },
+      {
+        "name": "Administra 10 UI de oxitocina intramuscular dentro del primer minuto del nacimiento, previo a descartar parto multiple.",
+        "medio": "Expediente Clínico y Partograma",
+        "sort_order": 19,
+        "section": "LABOR Y PARTO",
+        "estandar": "4. Se realiza Manejo Activo de la Tercera Etapa del Parto (MATEP)."
+      },
+      {
+        "name": "Realiza tracción controlada del cordón umbilical.",
+        "medio": "Observación y Partograma",
+        "sort_order": 20,
+        "section": "LABOR Y PARTO",
+        "estandar": "4. Se realiza Manejo Activo de la Tercera Etapa del Parto (MATEP)."
+      },
+      {
+        "name": "Realiza masaje uterino inmediatamente después de la salida de la placenta y cada 15 minutos por 2 horas.",
+        "medio": "Observación",
+        "sort_order": 21,
+        "section": "LABOR Y PARTO",
+        "estandar": "4. Se realiza Manejo Activo de la Tercera Etapa del Parto (MATEP)."
+      },
+      {
+        "name": "Apego inmediato.",
+        "medio": "Observación",
+        "sort_order": 22,
+        "section": "LABOR Y PARTO",
+        "estandar": "4. Se realiza Manejo Activo de la Tercera Etapa del Parto (MATEP)."
+      },
+      {
+        "name": "Vigila y registra signos vitales cada 15 minutos por 2 horas y cada 30 minutos por dos horas más.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 23,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Verifica el estado de conciencia.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 24,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Evalua globo uterino, palpandolo cada 15 minutos, (asegurandose que este duro y debajo del ombligo).",
+        "medio": "Observación",
+        "sort_order": 25,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Evalua hemorragia vaginal y presencia de desgarres en región perineal.",
+        "medio": "Observación",
+        "sort_order": 26,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Coloca pulsera de identificación.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 27,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Pregunta, observa y verifica, Si presenta signos y síntomas de peligro, estabiliza y refiere.",
+        "medio": "Observación, Expediente Clínico y Hoja de Referencia y Contrareferencia",
+        "sort_order": 28,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Activa Código Rojo.",
+        "medio": "Hoja de seguimiento de Código Rojo",
+        "sort_order": 29,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente y programa cita a la primera semana",
+        "medio": "Expediente Clínico",
+        "sort_order": 30,
+        "section": "LABOR Y PARTO",
+        "estandar": "5. Toda mujer en el puerperio inmediato recibe atención y monitoreo de signos de peligro según normas."
+      },
+      {
+        "name": "Limpia vias aéreas en caso necesario.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 31,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Seca al neonato con ropa limpia en forma cefalocaudal.",
+        "medio": "Observación",
+        "sort_order": 32,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Valora APGAR en el primer minuto y a los cinco minutos.",
+        "medio": "Observación",
+        "sort_order": 33,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Pinza cordón umbilical hasta que deje de pulsar (1 a 3 minutos).",
+        "medio": "Observación",
+        "sort_order": 34,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Pesa (si no dispone de balanza, mide perimetro branquial utilizando cinta de Shakir), mide longitud y perimetro cefálico.",
+        "medio": "Observación",
+        "sort_order": 35,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Evalua edad gestacional por método capurro.",
+        "medio": "Observación",
+        "sort_order": 36,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Verifica signos y síntomas de peligro durante las primeras 24 horas de nacido.",
+        "medio": "Observación",
+        "sort_order": 37,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Aplica vitamina K (1mg) en recien nacido a termino en cara anterior del muslo ò 0.5 mg. En recien nacido con peso menor de 1,500 gramos.",
+        "medio": "Observación",
+        "sort_order": 38,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Administra antibiótico profiláctico ocular.",
+        "medio": "Observación",
+        "sort_order": 39,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Administra antibiótico profiláctico vulvar.",
+        "medio": "Observación",
+        "sort_order": 40,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Administra vacuna Hepatitis B durante las primeras 24 hrs de vida.",
+        "medio": "Expediente Clínico, Carné de la Niña/o",
+        "sort_order": 41,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Administra vacuna BCG.",
+        "medio": "Observación",
+        "sort_order": 42,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Coloca pulsera de identificación.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 43,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Promueve el inicio de lactancia materna durante la primera media hora de vida (calostro).",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 44,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutiva si el caso lo amerita",
+        "medio": "Expediente Clínico, Hoja de Referencia y Contrareferencia",
+        "sort_order": 45,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      },
+      {
+        "name": "Registra la informacion en documentación corrrespondiente.",
+        "medio": "Libro de nacimientos, Expediente Clínico, Carné y Cuaderno de la niña y el niño (SIGSA 5a), SIGSA 3 C/S, SIGSA 4C/S",
+        "sort_order": 46,
+        "section": "ATENCIÓN INTEGRAL NEONATAL DURANTE EL NACIMIENTO",
+        "estandar": "1. Todo neonato recibe atención integral durante el nacimiento, según normas."
+      }
+    ]
+  },
+  "PUERP": {
+    "sheet": "ATENCION DEL PUERPERIO",
+    "sheet_order": 3,
+    "criteria": [
+      {
+        "name": "Identifica signos y síntomas de peligro y prioriza su atención con el proveedor de la consulta.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 1,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda mujer recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Evalúa signos vitales (presión arterial, temperatura, pulso, respiración).",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda mujer recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Realiza control de peso y talla.",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda mujer recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente.",
+        "medio": "Expediente Clínico",
+        "sort_order": 4,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda mujer recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Refiere a usuaria a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda mujer recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Verifica signos y síntomas de peligro.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 6,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Informa a usuaria el procedimiento a realizar.",
+        "medio": "Observación",
+        "sort_order": 7,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutiva si el caso lo amerita",
+        "medio": "Expediente Clínico y Hoja de Referencia y Contrareferencia",
+        "sort_order": 8,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Indaga si recibió control del puerperio, durante la primera semana.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 9,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Realiza papanicolaou o IVAA después de los 40 dias si no se lo ha realizado.",
+        "medio": "Expediente Clínico",
+        "sort_order": 10,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Evalua presencia de anemia.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 11,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Refiere para pruebas de laboratorio, según diagnóstico, en formularios correspondientes con firma y sello del servicio.",
+        "medio": "Observación, Formularios de laboratorio y Expediente Clínico",
+        "sort_order": 12,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Prescribe suplementación con hierro, ácido fólico y/o tratamiento según diagnóstico.",
+        "medio": "Expediente Clínico, SIGSA 3 C/S",
+        "sort_order": 13,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Evalua estado emocional de la usuaria.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 14,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente y define siguiente cita.",
+        "medio": "Expediente Clínico y SIGSA 3 C/S",
+        "sort_order": 15,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Indaga si tiene dudas.",
+        "medio": "Observación",
+        "sort_order": 16,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 17,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. A toda mujer se le realiza control del puerperio según normas."
+      },
+      {
+        "name": "Importancia del control en el puerperio.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 18,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Signos y síntomas de peligro.",
+        "medio": "Observación",
+        "sort_order": 19,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Plan de emergencia familiar.",
+        "medio": "Observación",
+        "sort_order": 20,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación",
+        "sort_order": 21,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Alimentación de la madre e importancia de la suplementación.",
+        "medio": "Observación",
+        "sort_order": 22,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Lactancia materna exclusiva durante los primeros 6 meses.",
+        "medio": "Observación",
+        "sort_order": 23,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Métodos de planificación familiar para la usuaria y para la pareja.",
+        "medio": "Observación",
+        "sort_order": 24,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Maternidad y paternidad resposable.",
+        "medio": "Observación",
+        "sort_order": 25,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda mujer recibe orientación sobre acciones preventivas, según normas."
+      },
+      {
+        "name": "Entrega dosis completas del medicamento.",
+        "medio": "Observación, Receta, SIGSA 4 C/S",
+        "sort_order": 26,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda mujer recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Explica dosis, horarios y efectos del tratamiento.",
+        "medio": "Observación",
+        "sort_order": 27,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda mujer recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Verifica si la usuaria comprendió la explicación.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 28,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda mujer recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Registra medicamento entregado y no entregado.",
+        "medio": "Observación y SIGSA 4 C/S",
+        "sort_order": 29,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda mujer recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Solicita firma o huella digital de usuaria (Si se entrega medicamento).",
+        "medio": "Observación",
+        "sort_order": 30,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda mujer recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Recuerda próxima cita.",
+        "medio": "Observación y Carné",
+        "sort_order": 31,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda mujer recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Entrega sulfato ferroso (2 tabletas cada 8 días).",
+        "medio": "SIGSA 4 C/S",
+        "sort_order": 32,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Entrega ácido fólico (1 tableta cada 8 días).",
+        "medio": "Observación",
+        "sort_order": 33,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Explica a la usuaria uso correcto de suplementos.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 34,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Verifica si la usuaria comprendió la explicación.",
+        "medio": "Observación",
+        "sort_order": 35,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Registra suplemento entregado y no entregado.",
+        "medio": "SIGSA 4 C/S",
+        "sort_order": 36,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Solicita firma o huella digital de usuaria (Si se entrega suplemento).",
+        "medio": "Observación",
+        "sort_order": 37,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Recuerda próxima cita.",
+        "medio": "Observación y Carné",
+        "sort_order": 38,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda mujer recibe suplementación, según normas."
+      },
+      {
+        "name": "Revisa carné.",
+        "medio": "Observación",
+        "sort_order": 39,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda mujer se le administra biológico según esquema de vacunación."
+      },
+      {
+        "name": "Administra biologico (Td-Tdap). Si no se cumplió esquema en el control prenatal.",
+        "medio": "Observación y Carné",
+        "sort_order": 40,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda mujer se le administra biológico según esquema de vacunación."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente y define siguiente cita.",
+        "medio": "Carné y SIGSA 5b",
+        "sort_order": 41,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda mujer se le administra biológico según esquema de vacunación."
+      }
+    ]
+  },
+  "NEON_CE": {
+    "sheet": "ATENCION AL NEONATO",
+    "sheet_order": 4,
+    "criteria": [
+      {
+        "name": "Identifica signos y síntomas de peligro y prioriza su atención con el proveedor de la consulta.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 1,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Todo neonato recibe evaluación inicial, según normas (a los 7 y a los 28 días de vida)."
+      },
+      {
+        "name": "Evalúa signos vitales (temperatura, pulso, respiración).",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Todo neonato recibe evaluación inicial, según normas (a los 7 y a los 28 días de vida)."
+      },
+      {
+        "name": "Pesa, mide longitud y perimetro cefálico. (7 y28 días)",
+        "medio": "Expediente Clínico, Carné y Cuaderno de la niña y el niño (SIGSA 5a)",
+        "sort_order": 3,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Todo neonato recibe evaluación inicial, según normas (a los 7 y a los 28 días de vida)."
+      },
+      {
+        "name": "Mide perimetro braquial a menores de 8 días (si no cuenta con una balanza).",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Todo neonato recibe evaluación inicial, según normas (a los 7 y a los 28 días de vida)."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Todo neonato recibe evaluación inicial, según normas (a los 7 y a los 28 días de vida)."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Todo neonato recibe evaluación inicial, según normas (a los 7 y a los 28 días de vida)."
+      },
+      {
+        "name": "Verifica signos y síntomas de peligro.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 7,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Realiza examen físico.",
+        "medio": "Observación",
+        "sort_order": 8,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutiva si el caso lo amerita",
+        "medio": "Expediente Clínico y Hoja de Referencia y Contrareferencia",
+        "sort_order": 9,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Evalua estado nutricional/monitoreo del crecimiento.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 10,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Prescribe tratamiento según diagnóstico.",
+        "medio": "Expediente Clínico y SIGSA 3 C/S",
+        "sort_order": 11,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Revisa carné y ordena vacunación según esquema.",
+        "medio": "Observación y Carné de niña/o",
+        "sort_order": 12,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Registra la informacion en documentación corrrespondiente y define siguiente cita.",
+        "medio": "Expediente clínico y SIGSA 3 C/S",
+        "sort_order": 13,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Indaga a madre o responsable si tiene dudas.",
+        "medio": "Observación",
+        "sort_order": 14,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 15,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "2. Todo neonato recibe atención integral, según normas."
+      },
+      {
+        "name": "Monitoreo del crecimiento y vigilancia del desarrollo.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 16,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Signos y síntomas de peligro.",
+        "medio": "Observación",
+        "sort_order": 17,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Plan de emergencia familiar.",
+        "medio": "Observación",
+        "sort_order": 18,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación",
+        "sort_order": 19,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "10 pasos para una Lactancia materna eficaz.",
+        "medio": "Observación",
+        "sort_order": 20,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Cuidados del cordón umbilical.",
+        "medio": "Observación",
+        "sort_order": 21,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Técnica madre canguro/prematuros (< 2,500 gr.)",
+        "medio": "Observación",
+        "sort_order": 22,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Enfermedades prevenibles por vacuna",
+        "medio": "Observación",
+        "sort_order": 23,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Cuidados post-vacunacion BCG.",
+        "medio": "Observación",
+        "sort_order": 24,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Entrega dosis completas del medicamento.",
+        "medio": "Observación, Receta y SIGSA 4C/S",
+        "sort_order": 25,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda madre o responsable del neonato recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Explica dosis y horarios del tratamiento.",
+        "medio": "Observación",
+        "sort_order": 26,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda madre o responsable del neonato recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Verifica si la madre o responsable comprendió la explicación.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 27,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda madre o responsable del neonato recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Registra medicamento entregado y no entregado.",
+        "medio": "SIGSA 4 C/S",
+        "sort_order": 28,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda madre o responsable del neonato recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Solicita firma de la madre o responsable (Si se entrega medicamento).",
+        "medio": "Observación",
+        "sort_order": 29,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda madre o responsable del neonato recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Recuerda próxima cita.",
+        "medio": "Observación y Carné de niña/o",
+        "sort_order": 30,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "4. Toda madre o responsable del neonato recibe tratamiento prescrito y orientación farmacoterapéutica."
+      }
+    ]
+  },
+  "LACT_5": {
+    "sheet": "ATENCION NIÑOS 29 D A MEN 5",
+    "sheet_order": 5,
+    "criteria": [
+      {
+        "name": "Identifica signos y síntomas de peligro y prioriza su atención con el proveedor de la consulta.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 1,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda niña/o recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Evalúa signos vitales (temperatura, pulso, respiración).",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda niña/o recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Pesa y mide longitud (< de 2 años)o talla(> de 2 años).",
+        "medio": "Expediente Clínico",
+        "sort_order": 3,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda niña/o recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente.",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda niña/o recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Refiere a la clinica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "1. Toda niña/o recibe evaluación inicial, según normas."
+      },
+      {
+        "name": "Revisa carné.",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Monitoreo del crecimiento: (Peso y longitud o talla y perímetro cefálico) de acuerdo a edad.",
+        "medio": "Observación, Expediente Clínico, Carné y Cuaderno de la niña y el niño (SIGSA 5a)",
+        "sort_order": 7,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Clasifica estado nutricional,",
+        "medio": "Observación",
+        "sort_order": 8,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Explica el estado nutricional de la niña/o.",
+        "medio": "Observación",
+        "sort_order": 9,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Entrega Suplementación con micronutrientes a niñas/os de 6 meses a menores de 5 años.",
+        "medio": "Observación, Carné y Cuaderno de la niña y el niño (SIGSA 5a) y SIGSA 4 C/S",
+        "sort_order": 10,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Entrega de zinc a niños/as 6 meses a menores de 5 años por retardo de crecimiento.",
+        "medio": "Observación",
+        "sort_order": 11,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Verificar esquema de vacunación",
+        "medio": "Observación",
+        "sort_order": 12,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Aplica vitamina \"A\" a partir de los 6 meses a menores de 1 años (dosis unica)",
+        "medio": "Observación",
+        "sort_order": 13,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Entrega desparasitante a niña/o de 1 año a menores de 5 años cada 6 meses.",
+        "medio": "Observación",
+        "sort_order": 14,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Registra la información en documentación correspondiente y define siguiente cita.",
+        "medio": "Carné y Cuaderno de la niña y el niño (SIGSA 5a), SIGSA 5 \"DA\"",
+        "sort_order": 15,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente en caso necesario.",
+        "medio": "Observación y Cuaderno de la niña y el niño (SIGSA 5a)",
+        "sort_order": 16,
+        "section": "ATENCIÓN EN PRECONSULTA",
+        "estandar": "2. A toda niña/o se le realiza monitoreo de crecimiento, según normas."
+      },
+      {
+        "name": "Verifica signos y síntomas de peligro.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 17,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Realiza examen físico.",
+        "medio": "Observación",
+        "sort_order": 18,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Estabiliza y refiere a un servicio de mayor capacidad resolutiva si el caso lo amerita",
+        "medio": "Expediente Clínico y Hoja de referencia y contrareferencia",
+        "sort_order": 19,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Evalua estado nutricional, detección, atención oportuna y prescribe suplementación y tratamiento según diagnóstico",
+        "medio": "Observación y Expediente Clínico y SIGSA 3 C/S",
+        "sort_order": 20,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Prescribe sulfato ferroso a lactantes con anemia: de 6 meses a menores de 5 años.",
+        "medio": "Expediente Clínico",
+        "sort_order": 21,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Refiere para pruebas de laboratorio según diagnóstico, en formularios correspondientes con firma y sello del servicio.",
+        "medio": "Observación, Formularios de laboratorio y Expediente Clínico",
+        "sort_order": 22,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Interpreta los resultados de las pruebas de laboratorio e informa a la madre o responsable de la niña/niño.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 23,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Revisa carné y ordena vacunación según esquema.",
+        "medio": "Observación y Carné de la niña/o",
+        "sort_order": 24,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Registra la información en documentación corrrespondiente y define siguiente cita.",
+        "medio": "Expediente Clínico y SIGSA 3 C/S",
+        "sort_order": 25,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Indaga a madre o responsable si tiene dudas.",
+        "medio": "Observación",
+        "sort_order": 26,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Refiere a la clínica correspondiente.",
+        "medio": "Observación",
+        "sort_order": 27,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "3. Toda niña/o de 29 días a menores de 5 años recibe atención integral, según normas."
+      },
+      {
+        "name": "Monitoreo del crecimiento y vigilancia del desarrollo.",
+        "medio": "Observación y Expediente Clínico",
+        "sort_order": 28,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Signos y síntomas de peligro.",
+        "medio": "Observación",
+        "sort_order": 29,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Plan de emergencia familiar.",
+        "medio": "Observación",
+        "sort_order": 30,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación",
+        "sort_order": 31,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Técnica madre canguro en prematuros(<de 2,500gr.)",
+        "medio": "Observación",
+        "sort_order": 32,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Desarrollo psicomotor .",
+        "medio": "Observación",
+        "sort_order": 33,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Esquema de vacunación y enfermedades prevenibles.",
+        "medio": "Observación",
+        "sort_order": 34,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Alimentación según estado nutricional.",
+        "medio": "Observación",
+        "sort_order": 35,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Lactancia materna exclusiva.",
+        "medio": "Observación",
+        "sort_order": 36,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Alimentación complementaria de acuerdo a la edad.",
+        "medio": "Observación",
+        "sort_order": 37,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Las 10 Reglas de oro.",
+        "medio": "Observación",
+        "sort_order": 38,
+        "section": "ATENCIÓN EN CONSULTA",
+        "estandar": "4. Toda madre o responsable de la niña/o recibe orientación sobre acciones preventivas según normas."
+      },
+      {
+        "name": "Entrega dosis completas del medicamento.",
+        "medio": "Observación, Receta y SIGSA 4 C/S",
+        "sort_order": 39,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Explica dosis y horarios del tratamiento prescrito.",
+        "medio": "Observación",
+        "sort_order": 40,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Entrega desparasitante a niña/o de 1 año a menores de 5 años cada 6 meses si es necesario.",
+        "medio": "Observación",
+        "sort_order": 41,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Verifica si la madre o responsable comprendió la explicación.",
+        "medio": "Observación y Entrevista a usuaria",
+        "sort_order": 42,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Registra medicamento entregado y no entregado.",
+        "medio": "SIGSA 4 C/S",
+        "sort_order": 43,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Solicita firma o huella digital de la madre o responsable (Si se entrega medicamento).",
+        "medio": "Observación",
+        "sort_order": 44,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Hace énfasis en importancia de próxima cita.",
+        "medio": "Observación y Carné de niña/niño",
+        "sort_order": 45,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "5. Toda madre o responsable de la niña/o recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Revisa carné.",
+        "medio": "Observación",
+        "sort_order": 46,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda niña/o se le administra biológico según esquema de vacunación."
+      },
+      {
+        "name": "Administra biológico según esquema de vacunación.",
+        "medio": "Observación y Carné de niña/niño",
+        "sort_order": 47,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda niña/o se le administra biológico según esquema de vacunación."
+      },
+      {
+        "name": "Registra la información en documentación corrrespondiente.",
+        "medio": "Carné y Cuaderno de la niña y el niño (SIGSA 5a)",
+        "sort_order": 48,
+        "section": "ATENCIÓN EN POST-CONSULTA",
+        "estandar": "6. A toda niña/o se le administra biológico según esquema de vacunación."
+      }
+    ]
+  },
+  "CORT_CULT": {
+    "sheet": "Atención y Cortesia ",
+    "sheet_order": 6,
+    "criteria": [
+      {
+        "name": "Saluda con respeto y en tono cordial a la usuaria/o.",
+        "medio": "Observación y Entrevista a usuaria/o",
+        "sort_order": 1,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Se presenta con su nombre y cargo.",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Llama a la usuaria/o por su nombre.",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Informa el procedimiento a realizar.",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Cumple criterios de privacidad durante el proceso de atención.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Permite el ingreso de un acompañante si la usuaria lo solicita.",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Realiza entrevista de satisfaccion de usuaria/o.",
+        "medio": "Observación y Formato de Entrevista",
+        "sort_order": 7,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Existe buzon de sugerencias para la usuaria/o.",
+        "medio": "Buzón de sugerencias",
+        "sort_order": 8,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "1. Toda usuaria/o es atendida/o con normas de cortesía."
+      },
+      {
+        "name": "Atiende a la usuaria/o en su idioma materno o solicita interprete.",
+        "medio": "Observación y Entrevista a usuaria/o",
+        "sort_order": 9,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "2. Toda usuaria/o es atendida/o con pertinencia cultural, según normas."
+      },
+      {
+        "name": "Respeta la cosmovisión de cada usuaria/o.",
+        "medio": "Observación",
+        "sort_order": 10,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "2. Toda usuaria/o es atendida/o con pertinencia cultural, según normas."
+      },
+      {
+        "name": "Permite que la usuaria elija la posición en la cual desea que su parto sea atendido.",
+        "medio": "Observación",
+        "sort_order": 11,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "2. Toda usuaria/o es atendida/o con pertinencia cultural, según normas."
+      },
+      {
+        "name": "Respeta el deseo de la usuaria de ser atendida por un proveedor de su mismo sexo (si el servicio de salud tiene la capacidad).",
+        "medio": "Observación",
+        "sort_order": 12,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "2. Toda usuaria/o es atendida/o con pertinencia cultural, según normas."
+      },
+      {
+        "name": "Permite el uso de elementos terapeúticos adecuados a la cultura.",
+        "medio": "Observación",
+        "sort_order": 13,
+        "section": "ATENCIÓN CON NORMAS DE CORTESIA Y PERTINENCIA CULTURAL",
+        "estandar": "2. Toda usuaria/o es atendida/o con pertinencia cultural, según normas."
+      }
+    ]
+  },
+  "LAB": {
+    "sheet": "LABORATORIO",
+    "sheet_order": 7,
+    "criteria": [
+      {
+        "name": "Exámen de orina",
+        "medio": "Observación, Producción y Entrevista a laboratorista",
+        "sort_order": 1,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "HB/HT",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Glicemia",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Grupo y Rh",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Hematología",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Prueba de VIH",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "VDRL o RPR",
+        "medio": "Observación",
+        "sort_order": 7,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Exámen de heces",
+        "medio": "Observación",
+        "sort_order": 8,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Gota Gruesa",
+        "medio": "Observación",
+        "sort_order": 9,
+        "section": null,
+        "estandar": "1. El laboratorio dispone de pruebas de laboratorio básicas para la atención materno neonatal e infantil según normas."
+      },
+      {
+        "name": "Ubica a la usuaria/o en una posición segura y cómoda.",
+        "medio": "Observación y Entrevista a usuaria/o",
+        "sort_order": 10,
+        "section": null,
+        "estandar": "2. A toda usuaria/o se le toma muestras aplicando la técnica correcta."
+      },
+      {
+        "name": "Identifica y rotula el material a utilizar.",
+        "medio": "Observación",
+        "sort_order": 11,
+        "section": null,
+        "estandar": "2. A toda usuaria/o se le toma muestras aplicando la técnica correcta."
+      },
+      {
+        "name": "Explica a usuaria el procedimiento a realizar.",
+        "medio": "Observación",
+        "sort_order": 12,
+        "section": null,
+        "estandar": "2. A toda usuaria/o se le toma muestras aplicando la técnica correcta."
+      },
+      {
+        "name": "Realiza la extracción de sangre y utiliza material descartable.",
+        "medio": "Observación",
+        "sort_order": 13,
+        "section": null,
+        "estandar": "2. A toda usuaria/o se le toma muestras aplicando la técnica correcta."
+      },
+      {
+        "name": "Solicita consentimiento informado firmado para pruebas de VIH.",
+        "medio": "Consentimiento informado",
+        "sort_order": 14,
+        "section": null,
+        "estandar": "2. A toda usuaria/o se le toma muestras aplicando la técnica correcta."
+      },
+      {
+        "name": "Define la importancia de cita para entrega de resultados.",
+        "medio": "Observación",
+        "sort_order": 15,
+        "section": null,
+        "estandar": "2. A toda usuaria/o se le toma muestras aplicando la técnica correcta."
+      },
+      {
+        "name": "Cuenta con procedimientos escritos.",
+        "medio": "Procedimientos escritos (POE´s)",
+        "sort_order": 16,
+        "section": null,
+        "estandar": "3. Todas las muestras se procesan de acuerdo a la procedencia técnica."
+      },
+      {
+        "name": "Procesa las muestras según pruebas diagnósticas.",
+        "medio": "Observación y Entrevista a laboratorista",
+        "sort_order": 17,
+        "section": null,
+        "estandar": "3. Todas las muestras se procesan de acuerdo a la procedencia técnica."
+      },
+      {
+        "name": "Cumple con la trazabilidad de las muestras y registra los resultados en libros correspondientes.",
+        "medio": "Observación y Libros de Registro",
+        "sort_order": 18,
+        "section": null,
+        "estandar": "3. Todas las muestras se procesan de acuerdo a la procedencia técnica."
+      },
+      {
+        "name": "Cumple con los requisitos de embalaje para referencia y traslado de muestra.",
+        "medio": "Observación, Entrevista a laboratorista y Manual de toma, manejo y envio de muestras (LNS)",
+        "sort_order": 19,
+        "section": null,
+        "estandar": "3. Todas las muestras se procesan de acuerdo a la procedencia técnica."
+      },
+      {
+        "name": "Realiza registro de pruebas.",
+        "medio": "Observación y Libro de Registro",
+        "sort_order": 20,
+        "section": null,
+        "estandar": "3. Todas las muestras se procesan de acuerdo a la procedencia técnica."
+      },
+      {
+        "name": "Control de calidad interno.",
+        "medio": "Registros",
+        "sort_order": 21,
+        "section": null,
+        "estandar": "4. El laboratorio garantiza la calidad de sus resultados."
+      },
+      {
+        "name": "Control de calidad externo.",
+        "medio": "Observación",
+        "sort_order": 22,
+        "section": null,
+        "estandar": "4. El laboratorio garantiza la calidad de sus resultados."
+      },
+      {
+        "name": "Aplica las Buenas Prácticas de Laboratorio.",
+        "medio": "Observación",
+        "sort_order": 23,
+        "section": null,
+        "estandar": "4. El laboratorio garantiza la calidad de sus resultados."
+      }
+    ]
+  },
+  "BIOSEG": {
+    "sheet": "BIOSEGURIDAD",
+    "sheet_order": 8,
+    "criteria": [
+      {
+        "name": "Se lava las manos antes y después de cada procedimiento.",
+        "medio": "Observación",
+        "sort_order": 1,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Uñas cortas sin esmalte, acrílico y sin accesorios.",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Utiliza agua corrida y jabón líquido.",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Se frota las manos en la palma, dorso y entre los dedos por 20 segundos como mínimo.",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Se seca con toalla de papel.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Cierra el chorro sin contaminarse las manos (utilizando la toalla de papel con la que se seco).",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Utiliza gel antiséptico con alcohol aplicando lavado en seco (si carece de insumos para lavado de manos).",
+        "medio": "Observación",
+        "sort_order": 7,
+        "section": "LAVADO DE MANOS",
+        "estandar": "1. Lavado de manos según normas de bioseguridad."
+      },
+      {
+        "name": "Utiliza guantes gruesos para realizar las tareas de limpieza y descontaminación.",
+        "medio": "Observación",
+        "sort_order": 8,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Limpia y descontamina diariamente pisos de áreas de atención de consulta externa con hipoclorito de sodio al 0.01% y registra.",
+        "medio": "Observación y Bitácora",
+        "sort_order": 9,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Limpia y descontamina diariamente pisos de áreas críticas con hipoclorito de sodio al 0.1% y registra.",
+        "medio": "Observación",
+        "sort_order": 10,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Limpia y descontamina diariamente baños con hipoclorito de sodio al 0.5% y registra.",
+        "medio": "Observación",
+        "sort_order": 11,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Realiza limpieza de pisos exclusivamente con mecha o toalla humeda, en las áreas de atención de usuario(a)s y áreas críticas y registra.",
+        "medio": "Observación",
+        "sort_order": 12,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Inicia el proceso de limpieza de las áreas más limpias hacía las áreas más sucias.",
+        "medio": "Observación y Entrevista a Proveedor/a de Salud",
+        "sort_order": 13,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Lava y descontamina con hipoclorito de sodio al 0.01% los recipientes de desechos sólidos como mínimo una vez a la semana o cuando sea necesario.",
+        "medio": "Observacion y Bitácora",
+        "sort_order": 14,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Realiza cambio de sabanas y/o papel en las camilllas.",
+        "medio": "Observación",
+        "sort_order": 15,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Descontamina paredes en las clínicas, emergencia y sala de partos y registra.",
+        "medio": "Observación y Bitácora",
+        "sort_order": 16,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Limpia y desinfecta mobiliario utilizado en las diferentes áreas de atención al iniciar y finalizar la jornada laboral y cuando sea necesario y registra.",
+        "medio": "Observación",
+        "sort_order": 17,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN GENERAL",
+        "estandar": "2. Limpieza y descontaminación general, según normas."
+      },
+      {
+        "name": "Limpia y desinfecta diariamente el equipo médico quirúrgico utilizado en las diferentes áreas de atención y registra.",
+        "medio": "Observación y Bitácora",
+        "sort_order": 18,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN DE INSTRUMENTOS Y EQUIPO",
+        "estandar": "3. Limpieza y descontaminación de instrumentos y equipo, según normas."
+      },
+      {
+        "name": "Coloca diariamente recipiente con hipoclorito de sodio al 0.5% en las clínicas, emergencia y sala de partos.",
+        "medio": "Observación y Entrevista a Proveedor/a de Salud",
+        "sort_order": 19,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN DE INSTRUMENTOS Y EQUIPO",
+        "estandar": "3. Limpieza y descontaminación de instrumentos y equipo, según normas."
+      },
+      {
+        "name": "Coloca el instrumental quirúrgico utilizado en recipiente con hipoclorito de sodio al 0.5% durante 10 minutos.",
+        "medio": "Observación",
+        "sort_order": 20,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN DE INSTRUMENTOS Y EQUIPO",
+        "estandar": "3. Limpieza y descontaminación de instrumentos y equipo, según normas."
+      },
+      {
+        "name": "Traslada correctamente el instrumental quirúrgico utilizado al área de esterilización al finalizar el proceso de atención.",
+        "medio": "Observación",
+        "sort_order": 21,
+        "section": "LIMPIEZA Y DESCONTAMINACIÓN DE INSTRUMENTOS Y EQUIPO",
+        "estandar": "3. Limpieza y descontaminación de instrumentos y equipo, según normas."
+      },
+      {
+        "name": "Realiza el proceso de esterilización en un área específica y exclusiva.",
+        "medio": "Observación",
+        "sort_order": 22,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Verifica la temperatura, humedad, ventilación del área de esterilización y registra.",
+        "medio": "Observación y Bitácora",
+        "sort_order": 23,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Clasifica y ordena adecuadamente el material y equipo.",
+        "medio": "Observación y Entrevista a Proveedor/a de Salud",
+        "sort_order": 24,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Aplica técnica de lavado manual, removiendo los restos de materia orgánica.",
+        "medio": "Observación",
+        "sort_order": 25,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Realiza enjuague de material y equipo con abundante agua corrida, eliminando completamente el detergente.",
+        "medio": "Observación",
+        "sort_order": 26,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Seca y verifica que no queden restos de materia orgánica en el material y equipo.",
+        "medio": "Observación",
+        "sort_order": 27,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Desarrolla el proceso de preparación, empaque de material, equipo y coloca cinta testigo.",
+        "medio": "Observación y Entrevista a Proveedor/a de Salud",
+        "sort_order": 28,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Describe con letra legible y clara el contenido del material o equipo empacado, fecha de esterilización, fecha de vencimiento y nombre del responsable.",
+        "medio": "Observación",
+        "sort_order": 29,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "El método de esterilización cumple con los parámetros de control específico, según el tipo de material, equipo y registra.",
+        "medio": "Observación y Libro de Registro",
+        "sort_order": 30,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Deja enfriar y manipula con las manos limpias y secas el material estéril.",
+        "medio": "Observación y Entrevista a Proveedor/a de Salud",
+        "sort_order": 31,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Traslada el material estéril en un recipiente exclusivo.",
+        "medio": "Observación",
+        "sort_order": 32,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Almacena el material y equipo estéril en óptimas condiciones.",
+        "medio": "Observación",
+        "sort_order": 33,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "Registra la recepción y entrega de material y equipo.",
+        "medio": "Observación y Libros de registro",
+        "sort_order": 34,
+        "section": "ESTERILIZACIÓN",
+        "estandar": "4. Esterilización de materiales, según normas."
+      },
+      {
+        "name": "En consulta externa y emergencia: el personal médico utiliza bata y el personal de enfermería utiliza uniforme según reglamento.",
+        "medio": "Observación",
+        "sort_order": 35,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "En atención de partos, el personal médico y de enfermería utiliza gorro, mascarilla, guantes estériles, bata, cubre zapatos o botas desechables y traje exclusivo para el área verde.",
+        "medio": "Observación",
+        "sort_order": 36,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "En el laboratorio, el personal utiliza bata de manga larga y guantes para realización de procedimientos.",
+        "medio": "Observación",
+        "sort_order": 37,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "En el laboratorio, el personal utiliza lentes protectores, guantes y mascarillas desechables N 95 para realización de Baciloscopias.",
+        "medio": "Observación",
+        "sort_order": 38,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "El personal utiliza turbante en el área de esterilización.",
+        "medio": "Observación",
+        "sort_order": 39,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "Para el manejo de desechos, el personal de intendencia utiliza bata gruesa, guantes industriales, mascarilla, botas de hule o zapatos gruesos y altos.",
+        "medio": "Observación",
+        "sort_order": 40,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "El personal de lavandería utiliza delantal/gabacha impermeable, guantes industriales y botas o zapatos impermeables.",
+        "medio": "Observación",
+        "sort_order": 41,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "Aplica el protocolo a seguir en caso de accidente laboral.",
+        "medio": "Protocolo",
+        "sort_order": 42,
+        "section": "USO DE EQUIPO DE PROTECCIÓN PERSONAL",
+        "estandar": "5. Uso de equipo de protección personal, según normas."
+      },
+      {
+        "name": "Clasifica la ropa contaminada y no contaminada.",
+        "medio": "Observación",
+        "sort_order": 43,
+        "section": "MANEJO, TRASLADO Y LAVADO DE ROPA",
+        "estandar": "6. Manejo, traslado y lavado de ropa, según normas."
+      },
+      {
+        "name": "Deposita la ropa en las bolsas correspondientes sin exceder las 3/4 partes de su capacidad.",
+        "medio": "Observación",
+        "sort_order": 44,
+        "section": "MANEJO, TRASLADO Y LAVADO DE ROPA",
+        "estandar": "6. Manejo, traslado y lavado de ropa, según normas."
+      },
+      {
+        "name": "Rotula la bolsa roja como potencialmente infeccioso y la transporta en recipientes herméticos.",
+        "medio": "Observación",
+        "sort_order": 45,
+        "section": "MANEJO, TRASLADO Y LAVADO DE ROPA",
+        "estandar": "6. Manejo, traslado y lavado de ropa, según normas."
+      },
+      {
+        "name": "Desinfecta la ropa contaminada sumergiéndola en hipoclorito de sodio al 0.5% durante 10 minutos.",
+        "medio": "Observación",
+        "sort_order": 46,
+        "section": "MANEJO, TRASLADO Y LAVADO DE ROPA",
+        "estandar": "6. Manejo, traslado y lavado de ropa, según normas."
+      },
+      {
+        "name": "Realiza el enjuague, lavado y secado de la ropa para su almacenamiento y distribución.",
+        "medio": "Observación",
+        "sort_order": 47,
+        "section": "MANEJO, TRASLADO Y LAVADO DE ROPA",
+        "estandar": "6. Manejo, traslado y lavado de ropa, según normas."
+      },
+      {
+        "name": "Revisa y registra diariamente que los recipientes para desechos contengan las bolsas correspondientes en cada área de atención.",
+        "medio": "Observación y Bitácora",
+        "sort_order": 48,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Clasifica los distintos tipos de desechos en el área dónde se generan.",
+        "medio": "Observación",
+        "sort_order": 49,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Identifica debidamente recipientes para desechos.",
+        "medio": "Observación",
+        "sort_order": 50,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Descarta agujas y material punzocortante contaminado en recipientes rígidos imperforables o cajas de bioseguridad.",
+        "medio": "Observación",
+        "sort_order": 51,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cambia el recipiente para eliminación de punzocortantes al estar lleno hasta las 3/4 partes de su capacidad.",
+        "medio": "Observación",
+        "sort_order": 52,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cierra las bolsas para manejo de desechos hasta las 3/4 partes de su capacidad y las etiqueta correctamente para su eliminación.",
+        "medio": "Observación",
+        "sort_order": 53,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Ubica recipientes para desechos en áreas de fácil acceso.",
+        "medio": "Observación",
+        "sort_order": 54,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cuenta con plan de manejo de desechos socializado con el personal del distrito.",
+        "medio": "Plan de manejo de desechos sólidos y conocimiento",
+        "sort_order": 55,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Realiza la recolección de desechos diariamente y cuando sea necesario.",
+        "medio": "Observación",
+        "sort_order": 56,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Transporta los desechos de forma segura en carros o recipientes rígidos hérmeticamente cerrados al centro de acopio temporal.",
+        "medio": "Observación",
+        "sort_order": 57,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Esta diseñada la ruta interna para el transporte de residuos y desechos.",
+        "medio": "Ruta señalizada",
+        "sort_order": 58,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Evita la recolección y transporte de desechos en horarios de distribución de material estéril, de comidas y de consulta.",
+        "medio": "Observación",
+        "sort_order": 59,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cumple con el horario y ruta de recolección de los desechos establecido en el plan de manejo de desechos y registra.",
+        "medio": "Observación, Plan de manejo de desechos y Bitácora",
+        "sort_order": 60,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cuenta con un área específica para almacenamiento temporal de los desechos señalizado (centro de acopio).",
+        "medio": "Observación, Plan de manejo de desechos",
+        "sort_order": 61,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Almacena los desechos en forma que no causen filtraciones, volteos, rupturas o cualquier situación que dañe la integridad de las bolsas y recipientes.",
+        "medio": "Observación",
+        "sort_order": 62,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Entrega los desechos comunes al sistema municipal de recolección para su transporte y disposición final.",
+        "medio": "Observación y Entrevista a Proveedor/a de Salud",
+        "sort_order": 63,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cuenta con la contratación de una empresa para la disposición final de desechos bioinfecciosos.",
+        "medio": "Contrato",
+        "sort_order": 64,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Entrega los desechos bioinfecciosos y especiales a la empresa contratada para su transporte y disposición final.",
+        "medio": "Bitácora",
+        "sort_order": 65,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      },
+      {
+        "name": "Cuenta con un incinerador o relleno sanitario debidamente aprobado.",
+        "medio": "Observación, Plan de manejo de desechos, Aprobación del Departamento de Salud y Ambiente y Dictámen favorable del Ministerio de Ambiente y Recursos Naturales",
+        "sort_order": 66,
+        "section": "MANEJO DE DESECHOS",
+        "estandar": "7. Manejo de desechos, según normas."
+      }
+    ]
+  },
+  "EXTRAMUROS": {
+    "sheet": "EXTRAMUROS",
+    "sheet_order": 9,
+    "criteria": [
+      {
+        "name": "Censo de embarazadas actualizado.",
+        "medio": "Censo",
+        "sort_order": 1,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "1. El proveedor de salud registra y coordina la atención prenatal a nivel comunitario."
+      },
+      {
+        "name": "Croquis actualizado.",
+        "medio": "Croquis",
+        "sort_order": 2,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "1. El proveedor de salud registra y coordina la atención prenatal a nivel comunitario."
+      },
+      {
+        "name": "Mapeo de embarazadas.",
+        "medio": "Mapa",
+        "sort_order": 3,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "1. El proveedor de salud registra y coordina la atención prenatal a nivel comunitario."
+      },
+      {
+        "name": "Mapeo de comadronas.",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "1. El proveedor de salud registra y coordina la atención prenatal a nivel comunitario."
+      },
+      {
+        "name": "Plan de capacitación para comadronas.",
+        "medio": "Conocimientos",
+        "sort_order": 5,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "1. El proveedor de salud registra y coordina la atención prenatal a nivel comunitario."
+      },
+      {
+        "name": "Coordina seguimiento de planes de emergencia (parto, familiar y comunitario) con comadrona.",
+        "medio": "Conocimiento",
+        "sort_order": 6,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "1. El proveedor de salud registra y coordina la atención prenatal a nivel comunitario."
+      },
+      {
+        "name": "Importancia de asistir a los cuatro controles pre-natales.",
+        "medio": "Observación",
+        "sort_order": 7,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Signos y síntomas de peligro durante el embarazo.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 8,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Prevención de cáncer cérvico uterino.",
+        "medio": "Observación",
+        "sort_order": 9,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Alimentación saludable y actividad fisica durante el embarazo.",
+        "medio": "Observación",
+        "sort_order": 10,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Importancia de la suplementación con micronutrientes.",
+        "medio": "Observación",
+        "sort_order": 11,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Plan de emergencia familiar",
+        "medio": "Observación",
+        "sort_order": 12,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación",
+        "sort_order": 13,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Lactancia materna exclusiva.",
+        "medio": "Observación",
+        "sort_order": 14,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Planificación familiar.",
+        "medio": "Observación",
+        "sort_order": 15,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Prácticas de higiene incluyendo lavado de manos.",
+        "medio": "Observación",
+        "sort_order": 16,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "2. Toda embarazada con factores de riesgo recibe orientación sobre acciones preventivas del control prenatal durante la visita domiciliaria."
+      },
+      {
+        "name": "Activa plan de emergencia familiar.",
+        "medio": "Plan familiar y Entrevista a usuaria",
+        "sort_order": 17,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "3. Toda embarazada con signos y síntomas de peligro es referida a un servicio de mayor capacidad resolutiva."
+      },
+      {
+        "name": "Activa plan de emergencia comunitario.",
+        "medio": "Plan comunitario y Entrevista a usuaria",
+        "sort_order": 18,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "3. Toda embarazada con signos y síntomas de peligro es referida a un servicio de mayor capacidad resolutiva."
+      },
+      {
+        "name": "Realiza llenado de boleta de referencia.",
+        "medio": "Referencia y Ficha Clínica",
+        "sort_order": 19,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "3. Toda embarazada con signos y síntomas de peligro es referida a un servicio de mayor capacidad resolutiva."
+      },
+      {
+        "name": "Realiza visita domiciliaria para seguimiento de acciones según factor de riesgo identificado.",
+        "medio": "Ficha Clínica",
+        "sort_order": 20,
+        "section": "ATENCIÓN PRENATAL",
+        "estandar": "3. Toda embarazada con signos y síntomas de peligro es referida a un servicio de mayor capacidad resolutiva."
+      },
+      {
+        "name": "Mapeo de puérperas.",
+        "medio": "Croquis",
+        "sort_order": 21,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Realiza visita domiciliaria en (2 a 7 días y de 8 a 42 días).",
+        "medio": "Ficha Clínica y Observación",
+        "sort_order": 22,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Identifica y registra signos y síntomas de peligro y refiere a un servicio de mayor capacidad resolutiva.",
+        "medio": "Ficha Clínica y Observación",
+        "sort_order": 23,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Activa plan de emergencia familiar.",
+        "medio": "Plan familiar",
+        "sort_order": 24,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Activa plan de emergencia comunitario.",
+        "medio": "Plan comunitario",
+        "sort_order": 25,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Monitorea el cumplimiento del consumo de alimentación complementaria.",
+        "medio": "Ficha Clínica",
+        "sort_order": 26,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Suplementación con micronutrientes. (durante 6 meses posparto)",
+        "medio": "Carné y Ficha Clínica",
+        "sort_order": 27,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "1. A toda puérpera se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Signos y síntomas de peligro.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 28,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Plan de emergencia familiar.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 29,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 30,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Preparación y alimentación complementaria en periodo de lactancia de la madre e importancia de la suplementación.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 31,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Importancia de los controles durante el puerperio",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 32,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Lactancia materna exclusiva durante los primeros 6 meses.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 33,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Orienta sobre la importancia de la realización de IVAA/Papanicolau después de los 40 días, si no se lo ha realizado.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 34,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Métodos de planificación familiar para la usuaria y para la pareja.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 35,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Prácticas de higiene incluyendo el lavado de manos.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 36,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Maternidad y paternidad responsable.",
+        "medio": "Observación, Ficha Clínica y Entrevista a usuaria",
+        "sort_order": 37,
+        "section": "ATENCIÓN DEL PUERPERIO",
+        "estandar": "2. Toda puérpera recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Mapeo de neonatos, especialmente con factores de riesgo.",
+        "medio": "Croquis",
+        "sort_order": 38,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Seguimiento al 3o. y 7o. día. Verifica: Infección local, diarrea, candidiasis oral, cualquier problema de alimentación (2o. día), Bajo Peso al nacer (3o.) Problema de crecimiento (30 días)",
+        "medio": "Observación y Ficha Clínica",
+        "sort_order": 39,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Identifica y registra signos y síntomas de peligro y refiere a un servicio de mayor capacidad resolutiva.",
+        "medio": "Observación y Ficha Clínica",
+        "sort_order": 40,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica cuidado del cordón umbilical.",
+        "medio": "Observación y Ficha Clínica",
+        "sort_order": 41,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica técnicas de amamantamiento.",
+        "medio": "Observación",
+        "sort_order": 42,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica administración de vacuna Hepatitis B y BCG.",
+        "medio": "Carné de la Niña/o",
+        "sort_order": 43,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Evalúa perímetro braquial en menores de 8 días.",
+        "medio": "Observación y Ficha Clínica",
+        "sort_order": 44,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "1. A todo neonato se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Signos y síntomas de peligro.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 45,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Activación del Plan de emergencia familiar.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 46,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Activación del Plan de emergencia comunitario.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 47,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Lactancia materna exclusiva.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 48,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Medidas preventivas de higiene incluyendo lavado de manos y cuidados del cordón umbilical.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 49,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Cumplimiento de monitoreo de crecimiento y vigilancia del desarrollo.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 50,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Técnicas madre canguro en prematuros (< de 2,500 gr.)",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 51,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Monitoreo del crecimiento y vigilancia del desarrollo.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 52,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Cuidados post-vacunación BCG.",
+        "medio": "Observación, Ficha Clínica, Registro de visita domiciliaria",
+        "sort_order": 53,
+        "section": "ATENCIÓN AL NEONATO",
+        "estandar": "2. Toda madre o responsable del neonato recibe orientación sobre acciones preventivas durante la visita domiciliaria."
+      },
+      {
+        "name": "Poblacion menor de cinco años identificada",
+        "medio": "Listado/comunidad y Croquis",
+        "sort_order": 54,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "1. El proveedor de salud registra toda niña/o a nivel comunitario."
+      },
+      {
+        "name": "Mapeo de niña/os con desnutrición.",
+        "medio": "Mapa",
+        "sort_order": 55,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "1. El proveedor de salud registra toda niña/o a nivel comunitario."
+      },
+      {
+        "name": "Identifica y registra signos y síntomas de peligro y refiere a un servicio de mayor capacidad resolutiva.",
+        "medio": "Ficha Clínica",
+        "sort_order": 56,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Seguimiento de casos de desnutrición aguda (monitoreo del crecimiento)",
+        "medio": "Ficha Clínica y SIGSA 5 DA",
+        "sort_order": 57,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Evalúa circunferencia media del brazo para evaluación de riesgo nutricional y refiere oportunamente.",
+        "medio": "Ficha Clínica - Boleta de Referencia",
+        "sort_order": 58,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica lactancia materna exclusiva durante los primeros seis meses.",
+        "medio": "Observación, Ficha Clínica y entrevista a usuaria/o",
+        "sort_order": 59,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica lactancia materna continuada hasta los dos años y alimentación complementaria.",
+        "medio": "Observación, Ficha Clínica y entrevista a usuaria/o",
+        "sort_order": 60,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica cumplimiento de suplementación con micronutrientes (Vitamina A de 6 meses a menores de 1 año - Entrega Unica- y vitaminas y minerales espolvoreados de 6 meses a menores de 5 años c/6meses)",
+        "medio": "Observación, Ficha Clínica y entrevista a usuaria/o",
+        "sort_order": 61,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica esquema de vacunación.",
+        "medio": "Observación, Carné de Vacunación",
+        "sort_order": 62,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Verifica entrega de desparasitante",
+        "medio": "Ficha Clínica",
+        "sort_order": 63,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "2. A toda niña/o con factores de riesgo se le realiza visita domiciliaria de control y seguimiento."
+      },
+      {
+        "name": "Signos y síntomas de peligro. (Según edad)",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 64,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Importancia de evaluación del estado nutricional.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 65,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Plan de emergencia familiar.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 66,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Plan de emergencia comunitario.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 67,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Medidas preventivas de higiene incluyendo lavado de manos.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 68,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Técnica madre canguro en prematuros (< de 2,500 gr.)",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 69,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Desarrollo psicomotor .",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 70,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Esquema de vacunación.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 71,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Alimentación según estado nutricional.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 72,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Preparación de alimento complementario.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 73,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Lactancia materna exclusiva.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 74,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "Alimentación complementaria si corresponde.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 75,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      },
+      {
+        "name": "10 Reglas de oro.",
+        "medio": "Observación, Ficha Clínica, Entrevista a Proveedor/a de Salud y usuaria",
+        "sort_order": 76,
+        "section": "ATENCIÓN DE NIÑOS DE 29 DIAS Y < DE 5 AÑOS",
+        "estandar": "3. Toda madre o responsable de la niña/o recibe orientación sobre acciones de prevención durante la visita domiciliaria."
+      }
+    ]
+  },
+  "INFRA": {
+    "sheet": "Infraestructura",
+    "sheet_order": 10,
+    "criteria": [
+      {
+        "name": "Los espacios físicos del establecimiento permite la movilización interna del personal y usuarios.(Separan area administrativa y de atención)",
+        "medio": "Observación",
+        "sort_order": 1,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "La distribución de los ambientes es acorde al flujo para la atención.",
+        "medio": "Observación",
+        "sort_order": 2,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "Las paredes, pisos, techos, puertas y ventanas son seguros y se encuentran en buen estado.",
+        "medio": "Observación",
+        "sort_order": 3,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "Iluminación interna y externa y en buen estado.",
+        "medio": "Observación",
+        "sort_order": 4,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "Ventilación de acuerdo al área de atención.",
+        "medio": "Observación",
+        "sort_order": 5,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "Sanitarios para usuarios(as) en buen estado y funcionando.(separados)",
+        "medio": "Observación",
+        "sort_order": 6,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "Abastecimiento de agua potable suficiente y apta para consumo humano, para su funcionamiento.",
+        "medio": "Observación",
+        "sort_order": 7,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      },
+      {
+        "name": "Cuenta con un sistema de telecomunicaciones (teléfono, internet) funcionando.",
+        "medio": "Observación",
+        "sort_order": 8,
+        "section": null,
+        "estandar": "1. El establecimiento de salud cuenta con infraestructura segura para brindar una atención a la población."
+      }
+    ]
+  },
+  "DENGUE": {
+    "sheet": "Estándares de Calidad de Dengue",
+    "sheet_order": 6,
+    "criteria": [
+      {
+        "name": "Registra signos vitales en el expediente clínico:  \n*En caso de pacientes pediátricos se deben tener en cuenta los signos vitales correspondientes a la edad*\nTemperatura\nPulso / Frecuencia cardiaca\nPresión arterial,\nFrecuencia respiratoria",
+        "medio": "Expediente Clínico",
+        "sort_order": 1,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "1. Todo paciente con sospecha de dengue recibe evaluación inicial según norma y guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Registra peso y talla",
+        "medio": "Expediente Clínico",
+        "sort_order": 2,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "1. Todo paciente con sospecha de dengue recibe evaluación inicial según norma y guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Identifica antecedentes médicos y prioriza su atención con el proveedor de la consulta.",
+        "medio": "Expediente Clínico/Ficha Vigilancia",
+        "sort_order": 3,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Indaga y describe el motivo de consulta.",
+        "medio": "Expediente Clínico",
+        "sort_order": 4,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Describe si existen más personas en casa o vecinos con enfermedad similar.",
+        "medio": "Expediente Clínico/Ficha de Vigilancia",
+        "sort_order": 5,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Realiza anamnesis  (Edad, fecha de inicio de fiebre, fecha u hora del último pico febril, tolerancia oral -adecuada o no-)",
+        "medio": "Expediente Clínico",
+        "sort_order": 6,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Identifica y registra signos de alarma: \n* Dolor abdominal progresivo hasta ser continuo o sostenido e intenso y al final de la etapa febril.\n*Trastorno del sensorio (irritabilidad, somnolencia, letargo).\n*Sangrado de mucosa (gingivorragia, epistaxis, sangrado vaginal no asociado a menstruación o sangrado menstrual mayor al habitual y hematuria). \n*Acumulación de líquidos al final de la etapa febril (por clínica, por \nestudios de imágenes o ambos).\n*Hepatomegalia mayor de 2 cm por debajo de reborde costal y de instalación brusca. \n*Vómitos persistentes (tres o más en una hora o cuatro en seis horas).\n*Diuresis (frecuencia en las últimas 6 horas, volumen y hora de la última \nmicción).\n*Antecedentes personales patológicos",
+        "medio": "Expediente Clínico/Ficha de vigilancia epidemiológica integrada de Arbovirosis",
+        "sort_order": 7,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Registra examen físico que puede incluir: \nEstado de conciencia con la escala de Glasgow y de Blantyre \nEstado de hidratación \nPresencia de disnea \nAuscultación cardiaca \nAuscultación pulmonar •\nPresencia de derrames pleurales \nRevisión de abdomen: dolor abdominal, ascitis, hepatomegalia \nPresencia de sangrado \nPiel fría y llenado capilar \nPresencia de edema \nEstado nutricional (peso real y peso ideal)",
+        "medio": "Expediente Clínico",
+        "sort_order": 8,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Si presentó signos de alarma, estabilizó y refirió a un establecimiento de salud de mayor capacidad resolutiva, llenando hoja de referencia y documentación correspondiente, si el caso lo amerita.",
+        "medio": "Hoja de Referencia y Contrarreferencia y Expediente Clínico",
+        "sort_order": 9,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Registra ficha de vigilancia epidemiológica integrada de Vigilancia Epidemiológica (Dengue, Chikungunya y Zika)",
+        "medio": "Ficha de vigilancia epidemiológica integrada",
+        "sort_order": 10,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Realizó la clasificación de la gravedad del dengue (Sin signos de alarma, con signos de alarma y Grave)",
+        "medio": "Expediente Clínico, SIGSA 3",
+        "sort_order": 11,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Identifica fase del dengue en el que encuentra (febril/crítica/recuperación)",
+        "medio": "Expediente Clínico",
+        "sort_order": 12,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Refiere para pruebas de laboratorio, en caso amerita o según criterio médico.",
+        "medio": "Formularios de laboratorio y Expediente Clínico",
+        "sort_order": 13,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Prescribe tratamiento según guía (antipirético acetaminofén, Sales de rehidratación oral) dosis y frecuencia.",
+        "medio": "Expediente Clínico y SIGSA 3",
+        "sort_order": 14,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Registra cita para monitoreo cada 24 a 48 horas después del descenso de la fiebre sin el uso de antipiréticos",
+        "medio": "Expediente Clínico",
+        "sort_order": 15,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "2. Todo paciente con sospecha de dengue recibe atención según norma y Guía para el manejo clínico del dengue"
+      },
+      {
+        "name": "Registra plan educacional brindado, que incluye:\nReposo en cama\nDieta normal\nAbundantes líquidos (sales de rehidratación oral)\nMedios físicos (fiebre)\nAdministración de medicamentos (según indicación médica)",
+        "medio": "Expediente Clínico",
+        "sort_order": 16,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "3. Todo paciente con Dengue recibe orientación y/o consejería sobre acciones preventivas según Norma y Guía para el manejo clínico de dengue"
+      },
+      {
+        "name": "Registra plan educacional brindado sobre los signos de alarma al paciente o responsable para que regrese inmediatamente.",
+        "medio": "Expediente Clínico",
+        "sort_order": 17,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "3. Todo paciente con Dengue recibe orientación y/o consejería sobre acciones preventivas según Norma y Guía para el manejo clínico de dengue"
+      },
+      {
+        "name": "Registra medicamento (antipirético acetaminofén, Sales de rehidratación oral) dosis, frecuencia y si fue entregado o no entregado",
+        "medio": "SIGSA 4 C/S",
+        "sort_order": 18,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "4. Todo paciente con Dengue sin signos de alarma, recibe tratamiento prescrito y orientación farmacoterapéutica."
+      },
+      {
+        "name": "Solicitó firma o huella digital de la madre o responsable (Si se entrega medicamento).",
+        "medio": "Expediente Clínico",
+        "sort_order": 19,
+        "section": "MANEJO CLÍNICO DEL DENGUE",
+        "estandar": "4. Todo paciente con Dengue sin signos de alarma, recibe tratamiento prescrito y orientación farmacoterapéutica."
+      }
+    ]
+  }
+}

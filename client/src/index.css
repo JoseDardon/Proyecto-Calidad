@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  /* Tonos suaves, poco brillo, para reducir fatiga visual */
+  --color-page: #cfcbc4;
+  --color-card: #dfdad3;
+  --color-surface: #e8e4dd;
+  /* Paneles que antes eran blanco puro (menos brillo, más crema) */
+  --color-panel: #faf5ec;
+}
+
+/* Clases para fondos suaves en componentes */
+.bg-soft { background-color: var(--color-surface); }
+.bg-soft-card { background-color: var(--color-card); }
+.bg-panel {
+  background-color: var(--color-panel);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  color: #374151;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--color-page);
+}
+
+/* Utilidades que seguimos usando en componentes */
+.content {
+  @apply p-5 md:p-6;
+}
+
+.card {
+  @apply rounded-2xl border border-stone-200/80 p-5 shadow-sm transition-all duration-300 hover:shadow-lg;
+  background-color: var(--color-card);
+  backdrop-filter: blur(8px);
+}
+
+.muted {
+  @apply text-sm text-slate-500;
+}
+
+/* Botones con estados claros y animados */
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:pointer-events-none disabled:opacity-60 cursor-pointer;
+}
+.btn-primary {
+  @apply bg-sky-500 text-white hover:bg-sky-600 active:bg-sky-700 focus:ring-sky-500;
+}
+.btn-secondary {
+  @apply border border-stone-300 text-slate-700 hover:border-stone-400 active:bg-stone-100 focus:ring-stone-400;
+  background-color: var(--color-surface);
+}
+.btn-secondary:hover {
+  background-color: #d8d3cc;
+}
+.btn-danger {
+  @apply bg-red-500 text-white hover:bg-red-600 active:bg-red-700 focus:ring-red-500 border-0;
+}
+.btn-ghost {
+  @apply text-slate-600 hover:bg-slate-100 active:bg-slate-200 focus:ring-slate-300;
+}
+
+/* Inputs y selects */
+.input {
+  @apply rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm transition-all duration-300 placeholder:text-slate-500 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:shadow-lg focus:shadow-sky-500/10;
+  background-color: var(--color-surface);
+}
+
+input, select, textarea {
+  @apply rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm transition-all duration-300 placeholder:text-slate-500 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 focus:shadow-lg focus:shadow-sky-500/10;
+  background-color: var(--color-surface);
+}
+select {
+  cursor: pointer;
+}
+.select {
+  @apply rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm transition-colors focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-500/20 cursor-pointer;
+  background-color: var(--color-surface);
+}
+
+/* Grupos de botones tipo “selección” */
+.btn-group {
+  @apply inline-flex rounded-xl overflow-hidden border border-stone-200 p-0.5;
+  background-color: rgba(223, 218, 211, 0.9);
+}
+.btn-group button {
+  @apply px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200;
+}
+.btn-group button:not(.active) {
+  @apply text-slate-600 hover:text-slate-900;
+}
+.btn-group button:not(.active):hover {
+  background-color: var(--color-surface);
+}
+.btn-group button.active {
+  @apply text-sky-600 shadow-sm font-semibold;
+  background-color: var(--color-surface);
+}
+
+/* Tabla */
+table {
+  @apply w-full border-collapse text-sm;
+}
+th, td {
+  @apply text-left py-3 px-3 border-b border-stone-200;
+}
+th {
+  @apply font-semibold text-slate-600;
+  background-color: rgba(223, 218, 211, 0.9);
+}
+
+@media (max-width: 920px) {
+  .grid-kpis {
+    @apply grid-cols-1;
+  }
+}
+
+/* Estilos para incidencias */
+.severity-baja {
+  @apply inline-block px-3 py-1.5 text-xs font-semibold bg-green-100 text-green-800 rounded-full shadow-sm border border-green-200/50 transition-all duration-200 hover:shadow-md hover:bg-green-200;
+}
+.severity-media {
+  @apply inline-block px-3 py-1.5 text-xs font-semibold bg-yellow-100 text-yellow-800 rounded-full shadow-sm border border-yellow-200/50 transition-all duration-200 hover:shadow-md hover:bg-yellow-200;
+}
+.severity-alta {
+  @apply inline-block px-3 py-1.5 text-xs font-semibold bg-red-100 text-red-800 rounded-full shadow-sm border border-red-200/50 transition-all duration-200 hover:shadow-md hover:bg-red-200;
+}
+
+.status-abierto {
+  @apply inline-block px-3 py-1.5 text-xs font-semibold bg-blue-100 text-blue-800 rounded-full shadow-sm border border-blue-200/50 transition-all duration-200 hover:shadow-md hover:bg-blue-200;
+}
+.status-en-proceso {
+  @apply inline-block px-3 py-1.5 text-xs font-semibold bg-orange-100 text-orange-800 rounded-full shadow-sm border border-orange-200/50 transition-all duration-200 hover:shadow-md hover:bg-orange-200;
+}
+.status-cerrado {
+  @apply inline-block px-3 py-1.5 text-xs font-semibold bg-gray-100 text-gray-800 rounded-full shadow-sm border border-gray-200/50 transition-all duration-200 hover:shadow-md hover:bg-gray-200;
+}
+
+/* Efectos globales profesionales */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.loading-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.loading-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(207,203,196,0.5), transparent);
+  animation: shimmer 1.5s infinite;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mejores transiciones globales */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Impresión: ocultar elementos no deseados si se imprime desde la app */
+@media print {
+  .no-print,
+  aside,
+  nav,
+  button.btn {
+    visibility: hidden !important;
+  }
+  .content {
+    padding: 0;
+  }
+}
